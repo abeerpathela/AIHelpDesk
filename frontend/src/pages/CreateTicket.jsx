@@ -13,7 +13,7 @@ const CreateTicket = () => {
         e.preventDefault();
         setLoading(true);
         try {
-            await axios.post('http://localhost:5000/api/tickets', {
+            await axios.post('https://aihelpdesk-anxe.onrender.com/api/tickets', {
                 customerEmail,
                 subject,
                 description,

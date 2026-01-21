@@ -9,7 +9,7 @@ const TicketList = () => {
     useEffect(() => {
         const fetchTickets = async () => {
             try {
-                const { data } = await axios.get('http://localhost:5000/api/tickets');
+                const { data } = await axios.get('https://aihelpdesk-anxe.onrender.com/api/tickets');
                 setTickets(data);
             } catch (error) {
                 console.error('Error fetching tickets', error);

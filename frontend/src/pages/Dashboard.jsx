@@ -17,7 +17,7 @@ const Dashboard = () => {
     useEffect(() => {
         const fetchTickets = async () => {
             try {
-                const { data } = await axios.get('http://localhost:5000/api/tickets');
+                const { data } = await axios.get('https://aihelpdesk-anxe.onrender.com/api/tickets');
                 setStats({
                     total: data.length,
                     open: data.filter(t => t.status === 'open').length,

@@ -25,8 +25,8 @@ const TicketDetail = () => {
         const fetchData = async () => {
             try {
                 const [ticketRes, messagesRes] = await Promise.all([
-                    axios.get(`http://localhost:5000/api/tickets/${id}`),
-                    axios.get(`http://localhost:5000/api/messages/${id}`),
+                    axios.get(`https://aihelpdesk-anxe.onrender.com/api/tickets/${id}`),
+                    axios.get(`https://aihelpdesk-anxe.onrender.com/api/messages/${id}`),
                 ]);
                 setTicket(ticketRes.data);
                 setMessages(messagesRes.data);
@@ -62,7 +62,7 @@ const TicketDetail = () => {
         if (!newMessage.trim()) return;
 
         try {
-            const { data } = await axios.post('http://localhost:5000/api/messages', {
+            const { data } = await axios.post('https://aihelpdesk-anxe.onrender.com/api/messages', {
                 ticketId: id,
                 content: newMessage,
             });

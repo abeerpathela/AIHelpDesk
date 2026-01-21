@@ -25,7 +25,7 @@ const CustomerPortal = () => {
         setLoading(true);
 
         try {
-            const { data } = await axios.post('http://localhost:5000/api/tickets/public', {
+            const { data } = await axios.post('https://aihelpdesk-anxe.onrender.com/api/tickets/public', {
                 customerName: formData.name,
                 customerEmail: formData.email,
                 subject: formData.subject,
